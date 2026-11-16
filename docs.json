@@ -42,6 +42,7 @@
           "data",
           "library",
           "assistant",
+          "projects",
           "agents",
           "artifacts",
           "spreadsheets",

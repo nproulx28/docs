@@ -34,6 +34,10 @@ The Assistant is your home screen in Pluvo. **New chat** at the top of the sideb
 
 If an answer is heading the wrong way, choose **Stop** to end it early, or press Escape. Then send a new message with better direction rather than waiting it out.
 
+If a request runs for a long time, the Assistant pauses and asks how to proceed. Choose **Keep going**, or **Stop here and answer with what you have so far**.
+
+Hover over any message to see when it was sent.
+
 <Tip>
   You do not lose a half-written message if you navigate away. Pluvo keeps it as a draft, marked with a pencil next to **New chat** or next to the chat in your list, and puts it back when you return. Drafts are kept in your browser, so they do not follow you to another device.
 </Tip>
@@ -69,7 +73,7 @@ Next to Verification, the **Thinking** control sets how much reasoning the Assis
 
 For a straightforward question you get a straight answer. When you ask something that needs real digging, such as why a number moved or what is driving a variance, the Assistant runs a fuller investigation, working through the question step by step and showing each step as it completes.
 
-Under each answer you can open **Thoughts** to see the research the Assistant did, in plain language, such as querying your warehouse or reading a saved Table. Steps that returned rows can be expanded to preview them.
+Under each answer you can open **Thoughts** to see how the Assistant reasoned and the research it did, such as querying your warehouse or reading a saved Table. Click a thought to read it in full, and expand steps that returned rows to preview them.
 
 ## Checking a figure
 
@@ -94,7 +98,7 @@ The same views open from figures inside an artifact, for anyone who can read tha
 Every answer carries a **Used in this answer** row showing exactly what it drew on. Each item opens for more detail:
 
 - **Verified figures**, the count of numbers that came directly from your source data or were calculated from it
-- **Each data source** it queried, with the tables involved and when that source last synced
+- **Each data source** it queried, with the tables involved and when that source last synced. **Open data source** and **View data** take you to the source and its tables in a new tab
 - **Tables** from your Library that it ran, with when each ran and the values used if a Table takes inputs
 - **Metrics** from your Library that the answer used, with a link through to each definition
 - **Artifacts** it read for reference while writing the answer, which you can open beside the chat
@@ -129,6 +133,16 @@ Rows, calculations, metrics, and artifacts open in a panel beside your chat, eac
 ## Finding and organizing your chats
 
 Your conversations are listed under **Chats** in the sidebar, most recently active first, grouped by **Today**, **Yesterday**, **Previous 7 Days**, **Previous 30 Days**, and then by month.
+
+Each chat is titled from your first message, and once the conversation gets going, Pluvo gives it a short title based on what it is about. A title you rename yourself stays as you set it.
+
+A dot beside a chat tells you where it stands:
+
+- A pulsing dot means it is **Working**.
+- A highlighted dot means it **Needs your input**, for example when the Assistant asked a question, paused, or ran into a problem.
+- A coloured dot means there is an **Unread response**.
+
+Opening the chat clears the dot.
 
 - **Folders.** Use the **+** beside **Folders** to create one, then drag chats into it. Drag a chat out to remove it from the folder.
 - **Rename, move, or delete.** Each chat's menu lets you **Rename** it, **Move to folder**, or **Delete** it.

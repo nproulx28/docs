@@ -23,7 +23,7 @@ Open **Spreadsheets** from the sidebar, then choose how to start.
     Choose **New spreadsheet**. You get an empty workbook with one sheet, ready to build in.
   </Step>
   <Step title="Or import a workbook">
-    Choose **Import .xlsx** and pick an Excel file in `.xlsx` format, up to 25 MB. Older `.xls` files need saving as `.xlsx` first. The spreadsheet takes the file's name.
+    Choose **Import .xlsx** and pick an Excel file in `.xlsx` format, up to 100 MB. Older `.xls` files need saving as `.xlsx` first. The spreadsheet takes the file's name.
   </Step>
 </Steps>
 
@@ -36,7 +36,7 @@ Importing keeps the structure, logic, and look of your workbook: values, formula
 A few things do not carry over, and Pluvo tells you which when the import finishes. Defined names, cell comments, and filters may be left behind.
 
 <Tip>
-  If a workbook is over 25 MB, split it into smaller files first. Removing unused sheets and ranges is often enough.
+  If a workbook is over 100 MB, split it into smaller files first. Removing unused sheets and ranges is often enough.
 </Tip>
 
 ## Working in a spreadsheet
@@ -49,7 +49,9 @@ Your work saves automatically a couple of seconds after you stop typing, and whe
 
 Choose **Assistant** in the top bar to open a chat beside the sheet. It sees the sheet you are on and the cells you have selected, so you can ask about the numbers in front of you, or ask it to make changes. To point it at a specific range, select the cells, right-click, and choose **Assistant**.
 
-The Assistant can read and explain what is in the workbook, and it can edit it for you: enter values and formulas, apply number formats and styling, merge cells, resize and insert rows and columns, and add or rename sheets. While it works, the sheet is locked so your edits and its edits do not collide.
+The Assistant can read and explain what is in the workbook, and it can edit it for you: enter values and formulas, fill a formula down a column or across a row, copy ranges with their formulas and formats, apply number formats and styling, merge cells, resize and insert rows and columns, and add or rename sheets. If an edit creates a circular reference, the Assistant fixes it before it tells you the work is done.
+
+Once the Assistant starts reading or changing the sheet, the grid shows **View only while the assistant works** until it finishes, so your edits and its edits do not collide. You can still scroll, select, copy, and use Find in the meantime.
 
 <Tip>
   Select the range you care about before you ask. "Add a year-on-year growth column next to this" is much easier for the Assistant to get right when it can see exactly which cells you mean.
@@ -93,13 +95,13 @@ From **Live data** you can manage each live sheet:
 
 Right-click any cell and choose **Trace this number** to see where it comes from. Pluvo follows the formulas back through the workbook to the live sheets and saved Tables behind them, and tells you if it also uses numbers typed in by hand. From there, **Show rows behind** opens the rows of the Table that produced the figure.
 
-When the Assistant uses a figure from a spreadsheet in an answer, it cites the spreadsheet, the cell, and the formula, with a link to open it.
+When the Assistant uses a figure from a spreadsheet in an answer or an artifact, click the figure to see the spreadsheet, the cell, and the formula behind it. **Open in spreadsheet** takes you straight to that cell.
 
 ## Sharing a spreadsheet
 
 A new spreadsheet is private to you. To give colleagues access, choose **Share** in the top bar, or from the spreadsheet's **⋯** menu in the list, and add people as **Viewer** or **Editor**. The list's **Shared with** column shows who has access.
 
-Viewers see the spreadsheet marked **View only** and cannot change it. See **Sharing & Access** for how sharing works across Pluvo.
+Viewers see the spreadsheet marked **View only** and cannot change it. You can also share a spreadsheet with guests, who can open it but cannot chat, edit, refresh, or see the data behind it. See **Sharing & Access** for how sharing works across Pluvo.
 
 ## Getting your work out
 

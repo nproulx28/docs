@@ -20,7 +20,7 @@ From **Data**, choose to add a data source and pick from the categories below. U
 
 **Data Warehouses.** Connect directly to your warehouse to bring in data at scale: PostgreSQL, Snowflake, and Databricks.
 
-**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Acumatica, SyteLine, Harvest, Ramp, Brex, Measure, Float, Rillet, Tabs, and Gusto.
+**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Attio, Acumatica, SyteLine, Harvest, Ramp, Brex, Measure, Float, Rillet, Tabs, Siigo, and Gusto.
 
 **Google Drive.** Connect a spreadsheet or a whole folder from your Drive, and Pluvo keeps it in sync.
 
@@ -129,7 +129,7 @@ Choose **Save schedule** to apply it. Times are in your own timezone. Schedules 
 
 Open a connection from the **Data** list to see everything about it on one page.
 
-**Overview** shows its status, type, when it last synced, and how many records it holds, along with its sync schedule and its credentials, which you can update with **Edit credentials**. If access has expired, a banner asks you to **Reconnect**. For uploaded workbooks, it shows the original file and which sheet became which table. **Disconnect** removes the connection.
+**Overview** shows its status, type, when it last synced, and how many records it holds, along with its sync schedule and its credentials, which you can update with **Edit credentials**. If access has expired, a banner asks you to **Reconnect**. For uploaded workbooks, it shows the original file and which sheet became which table. **Disconnect** removes the connection, and Pluvo removes its data in the background. If Pluvo could not revoke its own access in the other app, it tells you, so you can remove that access there.
 
 **Tables** lists every table the connection brings in, with each table's status: **Synced**, **Syncing**, **Queued**, **Error**, or **Unavailable**. You can search tables and columns, sync a single table, download a table's data, and use **Manage tables** to choose which tables to sync, as long as at least one stays selected. If you change the selection and sync before saving, Pluvo asks **Save your table changes?** so you can include them in the sync or discard them.
 

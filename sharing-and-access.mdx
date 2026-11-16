@@ -6,9 +6,9 @@ description: "Give teammates access to your work, choose what they can do with i
 
 ## What it does
 
-Sharing controls who can see your work and what they can do with it. You share with named people in your organization, and each person gets a level of access you choose.
+Sharing controls who can see your work and what they can do with it. You share with named people, and each person gets a level of access you choose.
 
-There are no public links. Access stays inside your organization, which means it is always something you can see and take back.
+There are no public links. Everyone you share with is a named person, which means access is always something you can see and take back.
 
 ## What you can share
 
@@ -16,6 +16,7 @@ There are no public links. Access stays inside your organization, which means it
 - **Data connections**, so colleagues can see that source's data in the Assistant and the Library, shared from the connection's menu in the **Data** list
 - **Spreadsheets**, shared with specific people at view or edit level
 - **Templates**, shared with specific people, or with your whole organization at once
+- **Projects**, shared with specific people, or with your whole organization at once. See **Projects**
 - **Skills**, shared with specific people, or with your whole organization at once
 
 **Rules** do not need sharing, since they always apply to everyone. **Agents** are private to the person who creates them, though the artifacts they produce can be shared.
@@ -33,18 +34,29 @@ Sharing a data source gives someone every table in it. To give them only some ta
     Choose **Share** on the item you want to share. On an artifact it sits in the top bar, next to the faces of the people who already have access.
   </Step>
   <Step title="Pick the people">
-    Start typing a name or email in **Invite by email**, then choose people from the list. You can add several at once.
+    Start typing a name or email in **Add people**, then choose people from the list. You can add several at once.
+  </Step>
+  <Step title="Choose their level">
+    Pick **Viewer** (can view) or **Editor** (can view and edit). Viewer is selected to start with.
   </Step>
   <Step title="Share it">
-    Choose **Share**. Each person is added at **Viewer** level to start with.
+    Choose **Share**.
   </Step>
   <Step title="Adjust what they can do">
     Change anyone's level in the list beside their name, or remove their access entirely.
   </Step>
 </Steps>
 
+## Sharing with guests
+
+Guests are people with view-only access to your organization, such as board members or advisors. They appear in the share dialog with a **Guest** badge, and can only be added as **Viewer**.
+
+To share an artifact or spreadsheet with someone who is not in Pluvo yet, type their email address and choose the option to invite them as a guest. They appear under **Invited** and get access as soon as they join. You can invite up to 20 people at a time.
+
+Guests can open what you share with them, but cannot chat, edit, refresh, export, or see the data behind it.
+
 <Note>
-  You can only share with people who are already in your organization. If someone does not appear in the list, an admin needs to invite them first in **Settings**, under People.
+  Admins can turn guest sharing off in **Settings**, under General, with **Allow sharing with guests**. Anything already shared with guests stays shared, and admins can review it under **Sharing** in Settings.
 </Note>
 
 ## Levels of access
@@ -57,7 +69,7 @@ Anyone at Editor level or above can share an item. If you only have view access,
 
 ## Who already has access
 
-The share dialog shows two lists. **People with access** are those who were given it directly. **Inherited access** covers people who have it another way, such as through a parent folder, and those entries are managed where the access originates rather than on the item itself.
+The share dialog shows two lists. **People with access** are those who were given it directly. **Inherited access** covers people who have it another way, such as through a project, and those entries are managed where the access originates rather than on the item itself.
 
 ## What the other person sees
 

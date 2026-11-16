@@ -46,16 +46,24 @@ The **Metrics** tab lists every metric with its status, where it came from, how 
 
 ### Reading a metric
 
-Open a metric and everything about it is on one page. A strip across the top shows its status, source, how often it has been used, when it was updated, and its currency, followed by its description and any other names people use for it.
+Open a metric and the top of the page shows its name, its status, and its description, followed by any other names people use for it. Once a metric is approved, a card shows who approved it and when, and whether it still matches after the latest sync. If its result has changed since approval, the card says **Changed since approval** so you know to review it.
 
-Below that, in order:
+The rest of the page is organized into four tabs:
 
-- **Calculation**, the formula in plain language, with the exact query available under **Under the hood** if you want the precise version
-- **Source**, the connection and tables it draws on
-- **Preview**, the live numbers, which you can break down, along with how the metric checks out against the expected total for your data
-- **Dependencies**, the other metrics built on this one, so you know what else moves if you change it
-- **Usage**, where it has actually been used in answers
-- **History**, what has happened to it over time
+- **Description** shows the **Calculation**, laid out line by line, how the figure is shown, such as **Currency · USD**, the exact query under **Under the hood**, and **Dependencies**: the data it reads from and the other metrics built on it, so you know what else moves if you change it.
+- **Preview** shows the live numbers over time, which you can break down by a dimension.
+- **History** shows what has happened to the metric, from edits and approvals to every time it was used in an answer. Filter it to **Changes** or **Uses**. Each use shows the question that was asked, where it was asked, and the result.
+- **Validation** shows why Pluvo proposed the metric and how it checked out against your data when it was approved.
+
+Members see their own uses in full, and other people's uses as a count, for example "Used 5 times by 3 colleagues." Admins see every use.
+
+<Note>
+  If you do not have access to the data behind a metric, the page says **You can't use this metric**. Its calculation, values, and dependencies are hidden, and you can ask an admin to share its data sources with you.
+</Note>
+
+### How a formula reads
+
+Formulas are laid out as a ledger, one line per amount, with the operator (+, −, ×, ÷) in the left column and grouped lines indented. A sentence above the lines says where the amounts come from and how they are filtered. You see the same layout on the metric page, while building a metric, and when you check a figure in an answer.
 
 ### Creating a metric
 
@@ -76,9 +84,17 @@ Metrics are built in conversation with the Assistant.
   </Step>
 </Steps>
 
-If the Assistant suggests a change after you have edited the draft yourself, you choose: **Use assistant version** or **Keep my edits**. To change a saved metric, open it and choose **Edit**.
+If the Assistant suggests a change after you have edited the draft yourself, you choose: **Use assistant version** or **Keep my edits**.
 
-Formulas follow standard order of operations, so multiplication and division happen before addition and subtraction. To group terms differently, click the operator between two terms and add an opening or closing bracket.
+### Changing a saved metric
+
+Open the metric and choose **Edit**. The Assistant opens beside the metric workbench, walks you through how the metric is calculated, and asks what you would like to change. You lead: it only proposes an edit once you ask for one, and it raises anything that looks wrong as a question rather than fixing it. Nothing changes until you choose **Save changes**, and **Revert to saved version** undoes your edits before then.
+
+Saving takes effect straight away. If the formula changed, Pluvo checks the result against your data again, and an approved metric that can no longer be checked goes back to **Suggested** for review.
+
+To edit the formula by hand, hover over a line. **+** adds a term below it, from the same Table, a saved metric, or a fixed number. The arrows move the line up or down, and **×** removes it.
+
+Formulas follow standard order of operations, so multiplication and division happen before addition and subtraction. To group terms differently, click the operator between two terms and add an opening or closing bracket. Click a bracket to remove it.
 
 You can also build a metric out of other metrics. When you are working from a Table, **Saved metric** lets you reference other metrics built on that same Table.
 
@@ -208,6 +224,11 @@ Use a rule for something that must hold every time, and a skill for guidance tha
 ## Removing a metric or table
 
 Metrics and Tables can be deleted from their page or from the list. Deleting is permanent, so Pluvo asks you to confirm first.
+
+When you delete a Table, Pluvo first checks which metrics are built on it and lists them. You then choose:
+
+- **Delete Table only** keeps those metrics, but they are marked **Source deleted** and stop working.
+- **Delete Table and N Metrics** deletes the metrics along with the Table.
 
 Deleting a Table that live sheets use lists those spreadsheets first. Their live sheets keep their current values but can no longer refresh.
 

@@ -52,7 +52,9 @@ Artifacts carry their provenance with them, so you can interrogate any figure wi
 
 Figures traced back to a query appear with a **dotted underline**. Click one to see its value, what it measures, the source it came from, the period, how it was calculated, and when the data was last synced. Expand **View query** to see the exact query that produced it. Hover any table or chart for **Source**, which opens the data behind it, and **CSV**, which downloads it.
 
-Figures can also come from a spreadsheet. Those show the spreadsheet, the cell, and the formula they came from, with a link to open it.
+Figures can also come from a spreadsheet. Click one to see the spreadsheet, the cell, and the formula it came from, and choose **Open in spreadsheet** to go straight to that cell.
+
+On dashboards with filters, a filter that has many options becomes a search box, so you can find any value in the column.
 
 <Tip>
   Not every number carries a dotted underline. Pluvo marks what it can trace and leaves the rest plain, so an unmarked figure means it was not traced, rather than that it is wrong.
@@ -80,7 +82,7 @@ Choose **Edit** on the artifact, then pick how you want to work.
 
 **Edit with AI** opens the Assistant beside the artifact, picking up that artifact's own conversation. Describe the change, for example "change the Q3 column to show margin instead," and the Assistant edits it in place. **Edit a section** lets you click the exact part you mean first.
 
-**Edit text** lets you change the wording yourself, directly on the page. Click any outlined passage or list to edit it, format with bold, italic, bullets, or numbers, and add or delete blocks. Undo works as you would expect. When you are done, choose **Save**.
+**Edit text** lets you change the wording yourself, directly on the page. Click any outlined passage or list to edit it, format with bold, italic, bullets, or numbers, and add or delete blocks. On dashboards, titles, captions, and notes can be edited this way too. Undo works as you would expect. When you are done, choose **Save**.
 
 <Note>
   Figures that come from your data cannot be typed over, which keeps every number traceable. You can delete one, or type @ to insert a figure from the artifact. Amounts you type yourself are underlined, as a reminder that they are not linked to your data.
@@ -145,11 +147,33 @@ Dashboards, reports, and presentations can become templates. Canvases cannot.
 
 To use a template, open it from the **Templates** tab and choose **Use template**. The Assistant builds a new version from your current data. A dashboard is rebuilt as an exact copy with its queries updated, while a report or presentation shows you a preview first and asks before building.
 
+## Exporting an artifact
+
+Reports and presentations can be saved as a PDF to send or print. Choose **Export…** from the artifact's **⋯** menu, or **Export** in the artifact panel beside a conversation.
+
+<Steps>
+  <Step title="Choose a format">
+    **PDF** gives you pages to send or print. **HTML** gives you one page that opens in any browser, exactly as it looks on screen.
+  </Step>
+  <Step title="Set the layout">
+    For a report saved as a PDF, choose the **Orientation**, the **Margins**, how **Wide tables** are handled (**Landscape page** or **Shrink to fit**), and the **Background** (**As designed** or **Printer-friendly**). You can also start each section on a new page, and turn page numbers on or off. Presentations export one slide per page.
+  </Step>
+  <Step title="Check the preview and download">
+    A preview shows the pages as they will print and updates as you change the options. Choose **Download PDF** when it looks right.
+  </Step>
+</Steps>
+
+Paper size follows your location, US Letter in North America and A4 elsewhere. Pluvo remembers your choices for next time. Wide tables are never cut off: a table too wide for the page gets a landscape page, or is shrunk to fit.
+
+Dashboards and canvases can be saved with **Download HTML** from the **⋯** menu.
+
 ## Sharing an artifact
 
-Choose **Share**, add people from your organization, and pick whether each can view or edit. They get a notification and an email with a link.
+Choose **Share**, add people, pick **Viewer** or **Editor**, and choose **Share**. They get a notification and an email with a link.
 
 People with edit access can change the artifact, refresh it, and restore earlier versions. Viewers can read it and ask the Assistant about it.
+
+You can also share an artifact with guests, including people outside your organization, by typing their email address. Guests can open it but cannot chat, edit, refresh, or see the data behind it. See **Sharing & Access**.
 
 ## Finding and managing artifacts
 
@@ -160,7 +184,7 @@ Status tells you where an artifact stands: **Ready**, **Refreshing** while a ref
 Across the top of an artifact you will find **Ask Assistant**, **Edit**, **Refresh data**, and **Share**. Everything else lives in its **⋯** menu:
 
 - **History**, to see and restore earlier versions
-- **Download HTML**, to save it as a single file you can open outside Pluvo
+- **Export…** on reports and presentations, to save a PDF or HTML file, or **Download HTML** on dashboards and canvases
 - **Rename**
 - **Save as template**
 - **Delete**

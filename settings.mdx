@@ -14,7 +14,11 @@ Settings are grouped into **Account**, which everyone sees, and **Organization**
 
 Under **Profile** you can change the name shown to your teammates, upload a profile picture, and choose your **Interface theme**, either **Light** or **Dark**.
 
-This panel also lists every organization you belong to and the role you hold in each, with the option to switch between them.
+This panel also lists every organization you belong to and the role you hold in each.
+
+## Switching organizations
+
+If you belong to more than one organization, switch between them from the account menu at the bottom of the left sidebar. The **Organizations** section lets you search, shows a check beside the one you are in, and lists any invitations waiting for you, which you can **Accept** right there. A dot on the account button means an invitation is pending.
 
 ## Notification preferences
 
@@ -62,24 +66,32 @@ If you sign in through your company's single sign-on, you will not see the passw
 
 These are available to admins.
 
-**General** is where you set your organization's name and logo.
+**General** is where you set your organization's name and logo. It also holds:
 
-**People** is where you manage who has access. You can see everyone in your organization along with their role, status, and when they joined, plus any invitations that have not been accepted yet. A seat counter shows how many seats you have left.
+- **Allow sharing with guests**, on by default. Turn it off and nobody can share anything new with a guest. Items already shared with guests stay shared.
+- **SAML single sign-on**, so your team can sign in through Okta, Microsoft Entra ID, Google Workspace, or another SAML provider. To turn it on, choose **Contact support**.
+
+**Sharing** lists items shared across your organization. With **Guests only** turned on, it shows everything shared with guests, who owns it, and what access they have.
+
+**People** is where you manage who has access. You can see everyone in your organization along with their role, status, and when they joined, plus any invitations that have not been accepted yet under **Pending invites**. A seat counter shows how many seats you have left.
 
 <Steps>
-  <Step title="Invite someone">
-    Choose **Invite user**, enter their email address, and pick a role. They get an invitation and appear as pending until they accept.
+  <Step title="Invite people">
+    Choose **Invite people**, enter up to 20 email addresses, pick a role, and optionally choose **Data access groups**. Choose **Send invite**. They get an email with a link to join, and their groups apply when they accept.
   </Step>
   <Step title="Set or change a role">
     Change someone's role directly in the list. There are three roles: **Guest**, **Member**, and **Admin**.
   </Step>
   <Step title="Remove someone">
-    Use the menu at the end of their row to remove a member, or to revoke an invitation that has not been accepted.
+    Use the menu at the end of their row to remove a member. When you remove someone, choose who takes over ownership of everything they own. Pluvo suggests an admin to start with.
+  </Step>
+  <Step title="Manage a pending invitation">
+    From an invitation's menu, choose **Edit invitation** to change the role or groups and send it again, or remove it to cancel the invitation.
   </Step>
 </Steps>
 
 <Note>
-  Moving someone to **Guest** transfers ownership of what they own and makes their access view only. Pluvo asks you to confirm first, and the change cannot be undone.
+  Moving someone to **Guest** makes their access view only, and you choose who takes over ownership of what they own. Pluvo asks you to confirm first, and the change cannot be undone.
 </Note>
 
 <Tip>
