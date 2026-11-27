@@ -37,6 +37,10 @@ Changes save as you make them, so there is nothing to submit.
   Turning off the in-app master switch disables all in-app notifications, not just some. If you only want less email, leave it on and switch off the individual email types instead.
 </Tip>
 
+## Cloud accounts
+
+Under **Cloud Accounts** you manage the Google accounts Pluvo reads your Drive files with, across every organization you belong to. Each account shows the organizations that use it and how many files and folders it reads in each. You can reconnect an account, use it in the organization you are in without signing in again, or disconnect it, which removes its files from every organization and ends Pluvo's Google access. See **Data** for connecting Google Drive.
+
 ## Account security
 
 Under **Security** you can manage how you sign in.
@@ -69,6 +73,7 @@ These are available to admins.
 **General** is where you set your organization's name and logo. It also holds:
 
 - **Allow sharing with guests**, on by default. Turn it off and nobody can share anything new with a guest. Items already shared with guests stay shared.
+- **Privacy**, with two switches, both on by default. **Allow Pluvo support access** lets the Pluvo support team sign in as one of your members to see what they see while investigating an issue. **Share AI conversations with Pluvo** lets the Pluvo team review recent assistant conversations when investigating issues. Conversations are never used to train AI models, and turning it off does not affect your chat history.
 - **SAML single sign-on**, so your team can sign in through Okta, Microsoft Entra ID, Google Workspace, or another SAML provider. To turn it on, choose **Contact support**.
 
 **Sharing** lists items shared across your organization. With **Guests only** turned on, it shows everything shared with guests, who owns it, and what access they have.

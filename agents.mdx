@@ -41,9 +41,9 @@ Each run produces something you can keep. An agent always ends by creating or up
 
 ## Running an agent
 
-Open an agent and choose **Run now** to run it straight away. While it runs, **View run** shows its progress step by step, including the data it queried, then a summary and the **Outputs** it produced. A run can take a few minutes for simple work and longer for heavy analysis, and only one run of an agent happens at a time.
+Open an agent and choose **Run now** to run it straight away. While it runs, **View run** shows its progress live: a **Now** card with what it is doing at that moment, a timer, and the steps it has taken, such as querying the warehouse or using a saved Table. Earlier steps fold away so the latest stay in view, and each can be expanded to see its detail. The **Outputs** appear as soon as the run makes them, and a summary follows when it finishes. A run can take a few minutes for simple work and longer for heavy analysis, and only one run of an agent happens at a time.
 
-If a run cannot get something it needs to do the work properly, it stops and explains why rather than guessing.
+If a run cannot get something it needs to do the work properly, it stops and explains why rather than guessing. If a run stops unexpectedly partway through, its page marks it **Interrupted**.
 
 ## Scheduling an agent
 
@@ -62,13 +62,24 @@ Times are on the hour and in your own timezone. Scheduled runs always use the la
 
 To stop an agent running on a schedule, set it back to **Manual only**.
 
+## Finding your way around an agent
+
+The **Agents** list shows each agent with a one-line description of what it does, when it last ran and how that run went, its schedule, its project, and its owner. Pluvo writes the description for you once the agent is published.
+
+Two kinds of status appear, and they mean different things:
+
+- **The agent's own state** sits beside its name: **Draft** if it has never been published, **Unpublished changes** if you have edits waiting, **Archived**, or **No project access** if its owner can no longer edit the project it belongs to. A published agent with nothing waiting is **Live**.
+- **Its last run** shows in the **Last run** column: **Queued**, **Running**, **Completed**, **Failed**, or **Cancelled**, with how long ago it happened, or **Never run**.
+
+Open an agent to see its runs alongside its details: its status, published version, owner, instructions, and schedule.
+
 ## Checking past runs
 
-Each agent's page lists its runs, newest first, showing when each ran, whether it was scheduled or manual, how long it took, its status, and the artifacts it produced. Open a run to see exactly what it did.
+Each agent's page lists its runs, newest first, showing when each ran, whether it was scheduled or manual, how long it took, its status, and the artifacts it produced. Each run also shows a one-line result, such as "16 findings to review, 19 checks passed", so you can see how it went at a glance. Open a run to see exactly what it did.
 
 ## Knowing when a run finishes
 
-When a run completes or fails, Pluvo lets you know, in your Inbox and by email. The notification takes you straight to the run, so you can open what it produced or see what went wrong.
+When a run completes or fails, Pluvo lets you know, in your Inbox and by email. The notification comes from the agent itself, for example "Monthly variance pack completed a run", and takes you straight to the run, so you can open what it produced or see what went wrong.
 
 To stop the emails, turn off **An agent you own completes or fails** in your notification settings.
 
@@ -76,7 +87,7 @@ To stop the emails, turn off **An agent you own completes or fails** in your not
 
 Edit an agent's instructions at any time, then **Publish** to make the changes live. **Version history** shows every published version, and **Discard draft** throws away unpublished edits.
 
-When you no longer need an agent, **Archive** it. Its history stays available under **Archived** on the Agents page, and you can restore it later. An archived agent does not run.
+When you no longer need an agent, **Archive** it. Its history stays available under **Archived** on the Agents page, and you can restore it later. An archived agent does not run, and when you restore it, its schedule stays off until you turn it back on. Agents in a project are also archived when the project is.
 
 <Note>
   Agents are private to the person who creates them. Other people in your organization do not see your agents, though you can share the artifacts they produce.

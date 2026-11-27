@@ -11,7 +11,7 @@ Spreadsheets gives you a familiar grid for building models without leaving Pluvo
 Start from a blank sheet, import a workbook you already have, such as an existing FP&A model, or ask the Assistant to build one for you.
 
 <Note>
-  Cells you type or paste are ordinary values. To keep a sheet linked to your data, add a **live sheet**, which fills itself from a saved Table in your Library and refreshes on demand.
+  Cells you type or paste are ordinary values. To keep a sheet linked to your data, add a **live sheet**, which fills itself from a saved Table in your Context Library and refreshes on demand.
 </Note>
 
 ## Creating a spreadsheet
@@ -31,9 +31,11 @@ You can also ask the Assistant in any chat to create a spreadsheet for you. It a
 
 ### What comes across when you import
 
-Importing keeps the structure, logic, and look of your workbook: values, formulas, number formats, merged cells, column widths, row heights, sheet names, and hidden sheets, along with cell styling such as fonts, fills, borders, and alignment. Exporting writes the same styling back out, so a model keeps its formatting on the way in and the way out.
+Importing keeps the structure, logic, and look of your workbook: values, formulas, number formats, merged cells, column widths, row heights, sheet names, and hidden sheets, along with cell styling such as fonts, fills, borders, and alignment. Defined names, array formulas, frozen panes, zoom, tab colours, and calculation settings come across too, and newer Excel functions such as XLOOKUP, FILTER, and SORT work as expected. Exporting writes all of this back out, so a model keeps its logic and formatting on the way in and the way out.
 
-A few things do not carry over, and Pluvo tells you which when the import finishes. Defined names, cell comments, and filters may be left behind.
+Every formula is recalculated when you import, so the numbers you see are worked out by Pluvo rather than copied from the file.
+
+A few things do not carry over, and Pluvo tells you which when the import finishes: cell comments, filters, and very large array ranges.
 
 <Tip>
   If a workbook is over 100 MB, split it into smaller files first. Removing unused sheets and ranges is often enough.
@@ -65,7 +67,7 @@ Chats with the spreadsheet Assistant are saved like any other, and **Past conver
 
 ## Live sheets
 
-A live sheet is a sheet filled straight from one of your approved Tables in the **Library**, so the numbers stay tied to your data instead of being pasted in. Build your model on the other sheets and point formulas at the live one.
+A live sheet is a sheet filled straight from one of your approved Tables in the **Context Library**, so the numbers stay tied to your data instead of being pasted in. Build your model on the other sheets and point formulas at the live one.
 
 <Steps>
   <Step title="Open Live data">
@@ -105,13 +107,19 @@ Viewers see the spreadsheet marked **View only** and cannot change it. You can a
 
 ## Getting your work out
 
-Choose **Export .xlsx** while you are in a spreadsheet, or **Download .xlsx** from its menu in the list, to save it as an Excel file named after the spreadsheet.
+Choose **Export .xlsx** from the spreadsheet's **⋯** menu, or **Download .xlsx** from its menu in the list, to save it as an Excel file named after the spreadsheet.
+
+## Duplicating for scenarios
+
+To try a scenario without touching your model, choose **Duplicate** from the spreadsheet's **⋯** menu or its menu in the list. Pluvo makes a copy called "Copy of" the original, with all its sheets and live sheets, and opens it. The copy belongs to you.
+
+You can also ask the Assistant, for example "make a downside case where growth is 5%." It duplicates the spreadsheet, names the copy after the scenario, and makes its changes only to the copy. If you do not ask for a copy, the Assistant edits the spreadsheet you are in.
 
 ## Finding and managing spreadsheets
 
 The **Spreadsheets** list shows the spreadsheets you have access to, with each one's name, owner, who it is shared with, and when it was created and last updated, with the most recently updated first. Search finds spreadsheets by name.
 
-From a spreadsheet's **⋯** menu in the list you can **Share** it, **Rename** it, **Download .xlsx**, or **Delete** it. Deleting is permanent and cannot be undone. Only the person who created a spreadsheet, or an organization admin, can delete it.
+From a spreadsheet's **⋯** menu in the list you can **Share** it, **Rename** it, **Duplicate** it, **Download .xlsx**, or **Delete** it. Deleting is permanent and cannot be undone. Only the person who created a spreadsheet, or an organization admin, can delete it.
 
 <Note>
   Spreadsheets have no version history. Export a copy before making large changes to a model you rely on.

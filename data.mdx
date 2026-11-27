@@ -6,7 +6,7 @@ description: "Connect your accounting systems, warehouses, and files so Pluvo ha
 
 ## What it does
 
-Data is where you connect the systems your numbers already live in. Once a source is connected, Pluvo syncs the underlying tables, keeps them up to date, and makes them available to everything else in the platform, from your Library to the Assistant.
+Data is where you connect the systems your numbers already live in. Once a source is connected, Pluvo syncs the underlying tables, keeps them up to date, and makes them available to everything else in the platform, from your Context Library to the Assistant.
 
 You can connect cloud data warehouses, accounting and finance apps, files in Google Drive, and files you upload yourself. Mix and match as many as you need, all in one place.
 
@@ -20,14 +20,14 @@ From **Data**, choose to add a data source and pick from the categories below. U
 
 **Data Warehouses.** Connect directly to your warehouse to bring in data at scale: PostgreSQL, Snowflake, and Databricks.
 
-**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Attio, Acumatica, SyteLine, Harvest, Ramp, Brex, Measure, Float, Rillet, Tabs, Siigo, and Gusto.
+**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Attio, Acumatica, SyteLine, Harvest, Productive, Ramp, Brex, Tipalti, Measure, Float, Rillet, Tabs, Siigo, Ashby, and Gusto. Xero also brings in payroll data for Australian organizations.
 
 **Google Drive.** Connect a spreadsheet or a whole folder from your Drive, and Pluvo keeps it in sync.
 
 **File Upload.** Upload a CSV or an Excel workbook, or add a **Freeform Text** source when the context you want to share is written rather than tabular.
 
 <Note>
-  Merge connectors have been retired, and apps now connect directly. If you have an older Merge connection, its data stays available to read in the Assistant and the Library, but it no longer syncs. To get fresh data, connect the same system again from **Direct Connectors**.
+  Merge connectors have been retired, and apps now connect directly. If you have an older Merge connection, its data stays available to read in the Assistant and the Context Library, but it no longer syncs. To get fresh data, connect the same system again from **Direct Connectors**.
 </Note>
 
 <Note>
@@ -57,7 +57,7 @@ Open a Google Drive connection to see the files behind it. For a folder, **What 
 
 A Google Drive connection reads files through the account of the person who connected it. Others who open it see who that is. If the account's access lapses, the connection shows **Reconnect needed**.
 
-The **Accounts** tab on the **Data** page lists the Google accounts you have connected and the files and folders each one is used for. You can reconnect or disconnect an account from there. Your connections themselves are on the **Sources** tab.
+Your Google accounts are managed in **Settings**, under **Cloud Accounts**. It lists each account you have connected, the organizations that use it, and how many files and folders each one reads. From there you can reconnect an account, reuse it in another organization without signing in again with **Use in this organization**, or disconnect it. Disconnecting removes its files from every organization listed and ends Pluvo's Google access. The files themselves stay in Google Drive.
 
 ## Uploading files
 
@@ -76,7 +76,7 @@ To update an uploaded file, open the connection and choose **Replace file**, the
 </Tip>
 
 <Tip>
-  Uploading a file here makes its data available to the Assistant and your Library. If you want to build a model by hand in a grid, use **Spreadsheets** instead.
+  Uploading a file here makes its data available to the Assistant and your Context Library. If you want to build a model by hand in a grid, use **Spreadsheets** instead.
 </Tip>
 
 ## Adding written context with Freeform Text
@@ -148,7 +148,7 @@ Each connection has its own access, like an artifact. The person who creates a c
 To give colleagues access, find the connection in the **Data** list, open its menu, and choose **Share**. People with edit access can sync it, change its schedule, and update its credentials.
 
 <Warning>
-  New connections are not shared with your organization automatically. When you connect a source that others need, share it straight away, otherwise colleagues will not see its data in the Assistant or the Library.
+  New connections are not shared with your organization automatically. When you connect a source that others need, share it straight away, otherwise colleagues will not see its data in the Assistant or the Context Library.
 </Warning>
 
 Sharing a connection gives someone every table in it. Admins can narrow that to specific tables, columns, or rows from the connection's **Access** tab. See **Data access**.
@@ -165,4 +165,4 @@ Sharing a connection gives someone every table in it. Admins can narrow that to 
 
 ## What's next
 
-Once your data is connected, head to the **Library** to review and approve what Pluvo has learned about it, so answers rest on definitions you have governed.
+Once your data is connected, head to the **Context Library** to review and approve what Pluvo has learned about it, so answers rest on definitions you have governed.

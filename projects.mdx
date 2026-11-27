@@ -28,19 +28,23 @@ To give a project its own look, click its icon in the header and pick a colour a
 
 ## Finding your projects
 
-The **Projects** page lists every project you can see, with its owner and members. Switch between **All projects**, **Starred**, and **Mine**, search by name or description, and choose **Archived projects** to see ones that are no longer active.
+The **Projects** page lists every project you can see, with its owner and who it is shared with. Switch between **All projects**, **Starred**, and **Mine**, search by name or description, and choose **Archived projects** to see ones that are no longer active.
 
 Star a project to keep it at hand. Starred projects also appear in their own section of the sidebar.
 
 ## Inside a project
 
-When you open a project, the sidebar switches to show just that project: its **Overview**, **Agents**, **Spreadsheets**, **Library**, and **Artifacts**, followed by its chats. **All projects** takes you back.
+When you open a project, the sidebar switches to show just that project: its **Overview**, **Agents**, **Spreadsheets**, **Context Library**, and **Artifacts**, followed by its chats. **All projects** takes you back.
 
-The **Overview** has a message box for asking about the project, the latest agent runs, and the project's chat history. Cards on the right summarize its properties, its Library, its agents and spreadsheets, and its members.
+The **Overview** has a message box for asking about the project, followed by a short setup checklist, the most recent artifacts, and the latest agent runs. Cards on the right summarize its properties, its members, its Context Library, and its agents and spreadsheets.
+
+The setup checklist walks you through the first steps: ask your first question, link metrics, tables, and skills, invite the people working on it, and set up an agent. Skip any step you do not need, and bring the checklist back from the project's **⋯** menu with **Show setup checklist**.
 
 ### Chats
 
-Chats started from the project's overview belong to the project. They appear in the project's sidebar rather than in your main chat list, though chat search still finds them. Choose **+** beside **Chats** to start another.
+Chats started from the project's overview belong to the project. They appear in the project's sidebar rather than in your main chat list, though chat search still finds them. Choose **+** beside **Chats** to start another. Chats stay private to the person who started them.
+
+In a project chat, the Assistant can see the project's spreadsheets and open them when you ask about the project's model. You can also ask what a project includes, such as its rules, skills, linked data, reports, spreadsheets, and agents. The Assistant only ever tells you about what you already have access to.
 
 ### Agents, spreadsheets, and artifacts
 
@@ -50,27 +54,33 @@ Anything you create from inside a project is filed there:
 - **Spreadsheets** created with **New spreadsheet** or **Import .xlsx**, or made by the Assistant in a project chat.
 - **Artifacts** made in the project's chats or by its agents. **New artifact** starts a project chat to build one. Project artifacts also appear in the main Artifacts list.
 
+The project's **Artifacts** page can be filtered by **Type** and **Owner**. Artifacts made by an agent show a small lightning badge on the owner's picture.
+
 The main **Artifacts**, **Spreadsheets**, and **Agents** lists have a **Project** column and filter, so you can see which project each item belongs to.
 
 ## Giving a project its context
 
-The project's **Library** has four tabs, and everything in them shapes the project's chats and agent runs.
+The project's **Context Library** has four tabs, and everything in them shapes the project's chats and agent runs.
 
-- **Metrics** and **Tables**: choose **Add metric** or **Add table** to link approved ones from your Library. The Assistant uses these first when they fit.
-- **Skills**: choose **New skill** to write one just for this project, or **Add skill** to link one from your Library. Project skills are visible to everyone in the project and editable by its editors.
+- **Metrics** and **Tables**: choose **Add metric** or **Add table** to link approved ones from your Context Library. The Assistant uses these first when they fit.
+- **Skills**: choose **New skill** to write one just for this project, or **Add skill** to link one from your Context Library. Project skills are visible to everyone in the project and editable by its editors.
 - **Rules**: choose **Add rule** and give it a title and the instruction. The Assistant follows project rules in every chat and agent run in the project, on top of your organization's rules. A project's rules can total up to 20,000 characters.
 
-Linked items stay in your Library. Choose the **X** beside one to remove it from the project.
+Skills and rules written elsewhere can be brought in with **Import .md**.
+
+Linked items stay in your Context Library. Choose the **X** beside one to remove it from the project.
 
 <Tip>
-  Use project rules for things that only matter to this workstream, for example "Before proposing any write-back to the accounting system, ask the project owner to approve it." Keep organization-wide rules in the main Library.
+  Use project rules for things that only matter to this workstream, for example "Before proposing any write-back to the accounting system, ask the project owner to approve it." Keep organization-wide rules in the main Context Library.
 </Tip>
 
 ## Sharing a project
 
 Choose **Share** on the project overview. Add people as **Viewer** (can view) or **Editor** (can view and edit), or turn on **Share with organization** so anyone in your organization can view it. Guests can only be added as Viewers.
 
-Members see the project, its project skills, and the artifacts and spreadsheets shared with it. When something is made in a project, its share dialog has a **Share with** switch for that project, on by default, so project members can view it. Turn it off to keep an item to yourself. Skills linked from your Library are shared with project members only if the skill's **Automatically share with project members** switch is on.
+The share dialog lists the owner first, then everyone else with access. If the project is shared with your whole organization, that shows as a single **Everyone in** row.
+
+Members see the project, its project skills, and the artifacts and spreadsheets shared with it. When something is made in a project, its share dialog has a **Share with** switch for that project, on by default, so project members can view it. Turn it off to keep an item to yourself. Skills linked from your Context Library are shared with project members only if the skill's **Automatically share with project members** switch is on.
 
 Project access is view-only for the items inside. To let someone edit a particular artifact or spreadsheet, share it with them directly.
 
@@ -83,13 +93,13 @@ Project access is view-only for the items inside. To let someone edit a particul
 From the **⋯** menu on the overview:
 
 - **Edit details** changes the name and description.
-- **Archive project** makes the project read-only. Members can still open it, but new chats, changes, and scheduled agent runs stop until it is restored.
-- **Restore project** brings an archived project back.
+- **Archive project** makes the project read-only and archives its agents. Members can still open it, but new chats and changes stop until it is restored. People can still edit the artifacts and spreadsheets they made in it.
+- **Restore project** brings an archived project back, along with the agents that were archived with it. Agents you archived on their own stay archived.
 
 ## Tips
 
 <Tip>
-  Set up the project's Library before you start chatting. Linking the right metrics and tables and adding a rule or two gets better answers from the first question.
+  Set up the project's Context Library before you start chatting. Linking the right metrics and tables and adding a rule or two gets better answers from the first question.
 </Tip>
 
 <Tip>

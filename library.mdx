@@ -1,18 +1,18 @@
 ---
-title: "Library"
-sidebarTitle: "Library"
+title: "Context Library"
+sidebarTitle: "Context Library"
 description: "Everything that shapes how Pluvo answers: the metrics and tables your figures come from, and the skills and rules that guide how it works."
 ---
 
 ## What it does
 
-The Library is your organization's context: the shared understanding Pluvo works from every time it answers. It holds the definitions your figures are calculated from, and the instructions that shape how Pluvo approaches a question.
+The Context Library is your organization's context: the shared understanding Pluvo works from every time it answers. It holds the definitions your figures are calculated from, and the instructions that shape how Pluvo approaches a question.
 
 Approval is what makes a definition count. Only approved definitions are used to answer questions, so anything suggested, rejected, disabled, or broken is never treated as authoritative. That is what keeps results consistent and defensible.
 
 ## What's in it
 
-Open **Library** from the sidebar and you land on the **Context Library**, organized into tabs:
+Open **Context Library** from the sidebar and you land on the **Context Library**, organized into tabs:
 
 - **Needs review**, suggestions and broken items waiting on a decision
 - **Metrics**, the named measures that ground Pluvo's answers
@@ -20,7 +20,7 @@ Open **Library** from the sidebar and you land on the **Context Library**, organ
 - **Skills**, standing instructions people switch on for themselves
 - **Rules**, organization-wide instructions applied to every answer, visible to admins
 
-If something needs your attention the Library opens on **Needs review**. If you are all caught up, it opens on **Metrics**.
+If something needs your attention the Context Library opens on **Needs review**. If you are all caught up, it opens on **Metrics**.
 
 To add something new, choose **Add context** and pick **Table**, **Metric**, **Skill**, or **Rule**. What you see depends on your role, so Rule appears only for admins.
 
@@ -80,7 +80,7 @@ Metrics are built in conversation with the Assistant.
     A live preview shows the number your formula produces, so you can confirm it before saving.
   </Step>
   <Step title="Name it and save">
-    Give it a clear name and description, add the other names people use for it so the Assistant finds it, then choose **Save metric**. **Open in Library** takes you to it.
+    Give it a clear name and description, add the other names people use for it so the Assistant finds it, then choose **Save metric**. **Open in Context Library** takes you to it.
   </Step>
 </Steps>
 
@@ -108,7 +108,7 @@ A **Table** is a reusable set of rows your organization has agreed on, defined o
 
 Each Table carries a plain-language contract: what a row represents, how dates are handled, which columns are safe to group or filter by, and what each column means.
 
-### Getting a Table into your Library
+### Getting a Table into your Context Library
 
 Tables are built in conversation with the Assistant too, and there are two ways in.
 
@@ -206,6 +206,12 @@ Open a rule to read it, edit it directly or with AI, activate or deactivate it, 
   Rules apply to everyone with no opt-out, so keep them few and deliberate. A long list of competing instructions dilutes the quality of every answer your team gets.
 </Warning>
 
+### Importing and exporting skills and rules
+
+Skills and rules can move in and out as Markdown files. On the **Skills** or **Rules** tab, choose **Import .md** and pick one or more `.md` files. Each file becomes a skill or rule, titled from the file's `title`, its first heading, or its file name, and can be up to 10,000 characters. Imported skills are switched on for you, and imported rules arrive as drafts so an admin can check them before they apply to everyone. A file that matches something already in the Context Library is skipped.
+
+To save one as a file, choose **Export as .md** from its menu in the list.
+
 ### Skills or rules?
 
 | | Rules | Skills |
@@ -240,6 +246,6 @@ If a data source is disconnected, the confirmation lists the saved Tables and Me
 
 ## Where your context comes from
 
-Metrics reach your Library five ways: from Pluvo's catalog of common definitions, discovered in your data, promoted from a saved query, saved from a conversation, or authored by your team in the builder. Every metric shows its source, so you always know where a definition came from.
+Metrics reach your Context Library five ways: from Pluvo's catalog of common definitions, discovered in your data, promoted from a saved query, saved from a conversation, or authored by your team in the builder. Every metric shows its source, so you always know where a definition came from.
 
 When the Assistant uses any of this context in an answer, it says so, and links back to the metrics, tables, skills, and rules it drew on. Clicking a metric figure in an answer opens the metric explorer, where you can see its governance and break the number down.
