@@ -20,11 +20,11 @@ From **Data**, choose to add a data source and pick from the categories below. U
 
 **Data Warehouses.** Connect directly to your warehouse to bring in data at scale: PostgreSQL, Snowflake, and Databricks.
 
-**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Attio, Acumatica, SyteLine, Harvest, Productive, Ramp, Brex, Tipalti, Measure, Float, Rillet, Tabs, Siigo, Ashby, and Gusto. Xero also brings in payroll data for Australian organizations.
+**Direct Connectors.** Connect straight to an app's own API for a native link: Xero, QuickBooks, NetSuite, Sage Intacct, Stripe, Salesforce, HubSpot, Attio, Acumatica, SyteLine, Harvest, Productive, Projector, Teamwork, Ramp, Brex, Tipalti, Measure, Float, Rillet, Tabs, Siigo, Ashby, and Gusto. Xero also brings in payroll data for Australian organizations.
 
 **Google Drive.** Connect a spreadsheet or a whole folder from your Drive, and Pluvo keeps it in sync.
 
-**File Upload.** Upload a CSV or an Excel workbook, or add a **Freeform Text** source when the context you want to share is written rather than tabular.
+**File Upload.** Upload a CSV, an Excel workbook, or a PDF, or add a **Freeform Text** source when the context you want to share is written rather than tabular.
 
 <Note>
   Merge connectors have been retired, and apps now connect directly. If you have an older Merge connection, its data stays available to read in the Assistant and the Context Library, but it no longer syncs. To get fresh data, connect the same system again from **Direct Connectors**.
@@ -78,6 +78,36 @@ To update an uploaded file, open the connection and choose **Replace file**, the
 <Tip>
   Uploading a file here makes its data available to the Assistant and your Context Library. If you want to build a model by hand in a grid, use **Spreadsheets** instead.
 </Tip>
+
+## Uploading PDFs
+
+PDFs can be added through **File Upload** alongside spreadsheets, up to 50 MB and 500 pages each. Each PDF becomes its own data source. PDFs in a connected Google Drive folder are picked up too, including ones added later.
+
+After import, Pluvo reads each PDF and works out what kind of document it is:
+
+- **Data table**, rows and columns to load as data
+- **Instructions**, guidance for how your team works
+- **Business document**, such as an invoice, bill, receipt, bank statement, purchase order, contract, payroll register, financial report, or tax form
+- **Left out**, not useful to Pluvo
+
+Open the source to see each PDF and its status. **Reading…** means Pluvo is still working on it, a document type such as **Invoice** means it has been sorted, and **Couldn't read** means the file could not be opened, for example because it is password-protected, damaged, or too large.
+
+### Reviewing PDFs Pluvo held back
+
+When Pluvo is not sure about a PDF, it holds it back and marks it **Needs review** rather than guessing. That happens when it is not confident of the type, when the file looks like a draft or holds several documents, or when it is a scan with no readable text.
+
+<Steps>
+  <Step title="Open the review">
+    Choose **Needs review** on the PDF, or the count of documents needing review on the source's overview. **Review documents** lists every PDF waiting on a decision, with the reason it was held back and Pluvo's best guess.
+  </Step>
+  <Step title="Choose what it is">
+    Pick **Data table**, **Instructions**, **Business document**, or **Left out**, then choose **Save**. Your choice is final, and Pluvo does not classify that PDF again.
+  </Step>
+</Steps>
+
+<Note>
+  An uploaded PDF cannot be replaced with a new version. To update one, upload the new file as a new source. PDFs in a Google Drive folder update on their own when the file changes.
+</Note>
 
 ## Adding written context with Freeform Text
 

@@ -90,11 +90,13 @@ If the Assistant suggests a change after you have edited the draft yourself, you
 
 Open the metric and choose **Edit**. The Assistant opens beside the metric workbench, walks you through how the metric is calculated, and asks what you would like to change. You lead: it only proposes an edit once you ask for one, and it raises anything that looks wrong as a question rather than fixing it. Nothing changes until you choose **Save changes**, and **Revert to saved version** undoes your edits before then.
 
-Saving takes effect straight away. If the formula changed, Pluvo checks the result against your data again, and an approved metric that can no longer be checked goes back to **Suggested** for review.
+Saving takes effect straight away and updates the same metric as a new version, rather than making a copy. Edits the Assistant makes for you are saved the same way. If the formula changed, Pluvo checks the result against your data again, and an approved metric that can no longer be checked goes back to **Suggested** for review.
 
 To edit the formula by hand, hover over a line. **+** adds a term below it, from the same Table, a saved metric, or a fixed number. The arrows move the line up or down, and **×** removes it.
 
 Formulas follow standard order of operations, so multiplication and division happen before addition and subtraction. To group terms differently, click the operator between two terms and add an opening or closing bracket. Click a bracket to remove it.
+
+When you build on a saved Table, the Assistant tells you which published version of the Table it is using, what one row represents, and which column uniquely identifies a row, so you know exactly what the metric is counting.
 
 You can also build a metric out of other metrics. When you are working from a Table, **Saved metric** lets you reference other metrics built on that same Table.
 
