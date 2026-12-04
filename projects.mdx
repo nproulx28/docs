@@ -36,7 +36,7 @@ Star a project to keep it at hand. Starred projects also appear in their own sec
 
 When you open a project, the sidebar switches to show just that project: its **Overview**, **Agents**, **Spreadsheets**, **Context Library**, and **Artifacts**, followed by its chats. **All projects** takes you back.
 
-The **Overview** has a message box for asking about the project, followed by a short setup checklist, the most recent artifacts, and the latest agent runs. Cards on the right summarize its properties, its members, its Context Library, and its agents and spreadsheets.
+The **Overview** has a message box for asking about the project, followed by a short setup checklist, the most recent artifacts, and your five most recent agent runs. Cards on the right summarize its properties, its members, its Context Library, and its agents and spreadsheets.
 
 The setup checklist walks you through the first steps: ask your first question, link metrics, tables, and skills, invite the people working on it, and set up an agent. Skip any step you do not need, and bring the checklist back from the project's **⋯** menu with **Show setup checklist**.
 
@@ -60,15 +60,15 @@ The main **Artifacts**, **Spreadsheets**, and **Agents** lists have a **Project*
 
 ## Giving a project its context
 
-The project's **Context Library** has four tabs, and everything in them shapes the project's chats and agent runs.
+The project's **Context Library** works like the main one, with four tabs: **Metrics**, **Tables**, **Skills**, and **Rules**. Everything in it shapes the project's chats and agent runs.
 
-- **Metrics** and **Tables**: choose **Add metric** or **Add table** to link approved ones from your Context Library. The Assistant uses these first when they fit.
-- **Skills**: choose **New skill** to write one just for this project, or **Add skill** to link one from your Context Library. Project skills are visible to everyone in the project and editable by its editors.
-- **Rules**: choose **Add rule** and give it a title and the instruction. The Assistant follows project rules in every chat and agent run in the project, on top of your organization's rules. A project's rules can total up to 20,000 characters.
+- **Metrics** and **Tables** linked to the project are used first. The Assistant reaches for them before anything else in your organization's Context Library, which stays available too.
+- **Skills** in the project are on for everyone who can see them, with no need to switch them on. Your own workspace skills still apply as well.
+- **Rules** apply only in this project, on top of your organization's rules.
 
-Skills and rules written elsewhere can be brought in with **Import .md**.
+To link existing items, choose **Add from Library** and pick approved metrics, tables, or skills. To write something just for this project, choose **New**, then **Skill** or **Rule**. Rules open in the same rule builder as organization rules, and anyone who can edit the project can write them. A project's active rules can total up to 20,000 characters. **New** also has **Import .md files**, for skills and rules written elsewhere.
 
-Linked items stay in your Context Library. Choose the **X** beside one to remove it from the project.
+To take something out, choose **Remove from project** from its menu. Linked items stay in your organization's Context Library. Opening an item from the project keeps you inside the project, with a link back to its Context Library.
 
 <Tip>
   Use project rules for things that only matter to this workstream, for example "Before proposing any write-back to the accounting system, ask the project owner to approve it." Keep organization-wide rules in the main Context Library.
@@ -95,6 +95,8 @@ From the **⋯** menu on the overview:
 - **Edit details** changes the name and description.
 - **Archive project** makes the project read-only and archives its agents. Members can still open it, but new chats and changes stop until it is restored. People can still edit the artifacts and spreadsheets they made in it.
 - **Restore project** brings an archived project back, along with the agents that were archived with it. Agents you archived on their own stay archived.
+
+When a project is archived or restored, its members are told in their Inbox. People whose agents were archived with it also get an email.
 
 ## Tips
 
